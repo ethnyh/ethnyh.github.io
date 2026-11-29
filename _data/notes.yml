@@ -73,7 +73,9 @@
     - title: "Value Function Approximation"
       file: /assets/lecture_note/COMP4212/Value function approximation.pdf
     - title: "Advanced Tricks for DQNs"
+      file: /assets/lecture_note/COMP4212/Advanced tricks for DQN.pdf
     - title: "Policy Gradient"
+      file: /assets/lecture_note/COMP4212/Policy Gradient.pdf
     - title: "Actor Critics"
     - title: "Advanced Policy Gradient"
     - title: "Continuous Control"
