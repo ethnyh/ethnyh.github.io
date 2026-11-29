@@ -56,7 +56,7 @@
       file: /assets/lecture_note/MATH2351/System of linear equation.pdf
     - title: "Nonlinear Equations"
       file: /assets/lecture_note/MATH2351/Nonlinear ODE.pdf
-    - title: "Partial Derivative Equation"
+    - title: "Partial Differential Equation"
       file: /assets/lecture_note/MATH2351/Partial Derivative Equation.pdf
 - course: COMP4212
   notes:
