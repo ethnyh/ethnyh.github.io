@@ -44,6 +44,7 @@
       file: /assets/lecture_note/MATH2033/Differentiability copy.pdf
     - title: "Integrability"
     - title: "Infinite Series Of Real Numbers"
+      file: /assets/lecture_note/MATH2033/Infinite Series.pdf
 - course: MATH2351
   notes:
     - title: "Complex Number & First-Order ODE"
