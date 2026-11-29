@@ -55,7 +55,9 @@
     - title: "Systems of Linear ODEs"
       file: /assets/lecture_note/MATH2351/System of linear equation.pdf
     - title: "Nonlinear Equations"
-    - title: "PDE"
+      file: /assets/lecture_note/MATH2351/Nonlinear ODE.pdf
+    - title: "Partial Derivative Equation"
+      file: /assets/lecture_note/MATH2351/Partial Derivative Equation.pdf
 - course: COMP4212
   notes:
     - title: "RL Basics"
