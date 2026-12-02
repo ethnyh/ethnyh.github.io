@@ -77,9 +77,12 @@
     - title: "Policy Gradient"
       file: /assets/lecture_note/COMP4212/Policy Gradient.pdf
     - title: "Actor Critics"
+      file: /assets/lecture_note/COMP4212/Actor Critic.pdf
     - title: "Advanced Policy Gradient"
     - title: "Continuous Control"
+      file: /assets/lecture_note/COMP4212/Continuous Control.pdf
     - title: "Imitation Learning"
+      file: /assets/lecture_note/COMP4212/Imitation Learning.pdf
     - title: "Model-Based RL"
 
 
