@@ -30,7 +30,9 @@
       file: /assets/lecture_note/COMP4211/morphological image processing.pdf
     - title: "Image Segmentation"
     - title: "Image Registration"
+      file: /assets/lecture_note/COMP4421/Image Registion.pdf
     - title: "Feature Extraction"
+      file: /assets/lecture_note/COMP4421/Feature Extraction.pdf
     - title: "Image Classification"
 - course: MATH2033
   notes:
