@@ -1,4 +1,4 @@
-- course: PHYS1002
+- course: PHYS1002 (Intro to Astronomy)
   notes:
     - title: "Introduction to Astronomy"
       file: /assets/lecture_note/PHYS1002/Introduction 2.pdf
@@ -10,7 +10,7 @@
       file: /assets/lecture_note/PHYS1002/Stars.pdf
     - title: "Black Holes & Galaxy"
       file: /assets/lecture_note/PHYS1002/Black Holes & Galaxy.pdf
-- course: COMP4421
+- course: COMP4421 (Image Processing)
   notes:
     - title: "Image Fundamentals"
       file: /assets/lecture_note/COMP4421/Fundamentals.pdf
@@ -34,7 +34,7 @@
     - title: "Feature Extraction"
       file: /assets/lecture_note/COMP4421/Feature Extraction.pdf
     - title: "Image Classification"
-- course: MATH2033
+- course: MATH2033 (Math Analysis)
   notes:
     - title: "Real Number System"
       file: /assets/lecture_note/MATH2033/Real Number System 2.pdf
@@ -48,7 +48,7 @@
       file: /assets/lecture_note/MATH2033/Integrablity 2.pdf
     - title: "Infinite Series Of Real Numbers"
       file: /assets/lecture_note/MATH2033/Infinite Series.pdf
-- course: MATH2351
+- course: MATH2351 (Differential Equation)
   notes:
     - title: "Complex Number & First-Order ODE"
       file: /assets/lecture_note/MATH2351/Lecture1-4.pdf
@@ -62,7 +62,7 @@
       file: /assets/lecture_note/MATH2351/Nonlinear ODE.pdf
     - title: "Partial Differential Equation"
       file: /assets/lecture_note/MATH2351/Partial Derivative Equation.pdf
-- course: COMP4212
+- course: COMP4212 (Reinforcement Learning)
   notes:
     - title: "RL Basics"
       file: /assets/lecture_note/COMP4212/RL Basic.pdf
@@ -86,20 +86,7 @@
     - title: "Imitation Learning"
       file: /assets/lecture_note/COMP4212/Imitation Learning.pdf
     - title: "Model-Based RL"
-
-
-
-
-
-
-
-
-
-
-
-
-
-- course: ELEC 2600
+- course: ELEC 2600 (Probability)
   notes:
     - title: "Part 1: Basic Probability "
       file: /assets/lecture_note/ELEC2600/Part1-Basic Probability Theorem.pdf
@@ -109,7 +96,7 @@
       file: /assets/lecture_note/ELEC2600/Part 3.pdf
     - title: "Part 4: Stochastic Process"
       file: /assets/lecture_note/ELEC2600/Part4.pdf
-- course: COMP 3211
+- course: COMP 3211 (Learning & Decision Making in AI)
   notes:
     - title: "Lecture 2: Reactive Agents"
       file: /assets/lecture_note/COMP3211/Lecture 2.pdf
@@ -129,7 +116,7 @@
       file: /assets/lecture_note/COMP3211/Lecture 9.pdf
     - title: "Lecture 10: Reasoning Under Uncertainty"
       file: /assets/lecture_note/COMP3211/Lecture 10.pdf
-- course: COMP 3711
+- course: COMP 3711 (Algorithm)
   notes:
     - title: Asymptotic Notation / Intro to Algorithm
       file: /assets/lecture_note/COMP3711/Asymptotic_notation_Intro.pdf
@@ -159,7 +146,7 @@
       file: /assets/lecture_note/COMP3711/Minimum Spanning Tree.pdf
     - title: Shortest Path
       file: /assets/lecture_note/COMP3711/Shortest Path.pdf
-- course: COMP 4211
+- course: COMP 4211 (Machine Learning)
   notes:
     - title: Linear Regression
       file: /assets/lecture_note/COMP4211/Linear regression.pdf
@@ -189,7 +176,7 @@
       file: /assets/lecture_note/COMP4211/SVM.pdf
     - title: Decision Trees and Random Forests
       file: /assets/lecture_note/COMP4211/Decision Tree and Random Forest.pdf
-- course: COMP 2012
+- course: COMP 2012 (Object-Oriented Programming)
   notes:
     - title: "Intro, Review, Const-ness"
       file: /assets/lecture_note/COMP2012/intro, review, const-ness.txt
@@ -207,9 +194,7 @@
       file: /assets/lecture_note/COMP2012/Hashing.txt
     - title: "rvalue Reference and Move Semantics"
       file: /assets/lecture_note/COMP2012/rvalue Reference and Move Semantics.txt
-
-
-- course: MATH 2011
+- course: MATH 2011 (Multivariable Calculus)
   notes:
     - title: Vector & Curves
       file: /assets/lecture_note/MATH2011/Vector&Curves.pdf
