@@ -17,11 +17,14 @@
     - title: "Morphological Image Processing"
       file: /assets/lecture_note/COMP4211/morphological image processing.pdf
     - title: "Image Segmentation"
+      file: /
+      
     - title: "Image Registration"
       file: /assets/lecture_note/COMP4421/Image Registion.pdf
     - title: "Feature Extraction"
       file: /assets/lecture_note/COMP4421/Feature Extraction.pdf
     - title: "Image Classification"
+
 - course: MATH2033 (Math Analysis)
   notes:
     - title: "Real Number System"
@@ -69,11 +72,13 @@
     - title: "Actor Critics"
       file: /assets/lecture_note/COMP4212/Actor Critic.pdf
     - title: "Advanced Policy Gradient"
+      file:
     - title: "Continuous Control"
       file: /assets/lecture_note/COMP4212/Continuous Control.pdf
     - title: "Imitation Learning"
       file: /assets/lecture_note/COMP4212/Imitation Learning.pdf
     - title: "Model-Based RL"
+      file: /assets/lecture_note/COMP4212/Model-Based RL.pdf
 - course: PHYS1002 (Intro to Astronomy)
   notes:
     - title: "Introduction to Astronomy"
