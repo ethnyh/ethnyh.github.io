@@ -17,13 +17,13 @@
     - title: "Morphological Image Processing"
       file: /assets/lecture_note/COMP4211/morphological image processing.pdf
     - title: "Image Segmentation"
-      file: /
-      
+      file: /assets/lecture_note/COMP4421/Image Segmentation.pdf
     - title: "Image Registration"
       file: /assets/lecture_note/COMP4421/Image Registion.pdf
     - title: "Feature Extraction"
       file: /assets/lecture_note/COMP4421/Feature Extraction.pdf
     - title: "Image Classification"
+      file: /assets/lecture_note/COMP4421/Image Classification.pdf
 
 - course: MATH2033 (Math Analysis)
   notes:
