@@ -1,15 +1,3 @@
-- course: PHYS1002 (Intro to Astronomy)
-  notes:
-    - title: "Introduction to Astronomy"
-      file: /assets/lecture_note/PHYS1002/Introduction 2.pdf
-    - title: "Earth/Moon/Sun"
-      file: /assets/lecture_note/Solar System 2.pdf
-    - title: "Solar System"
-      file: /assets/lecture_note/PHYS1002/Solar System.pdf
-    - title: "Stars"
-      file: /assets/lecture_note/PHYS1002/Stars.pdf
-    - title: "Black Holes & Galaxy"
-      file: /assets/lecture_note/PHYS1002/Black Holes & Galaxy.pdf
 - course: COMP4421 (Image Processing)
   notes:
     - title: "Image Fundamentals"
@@ -86,6 +74,18 @@
     - title: "Imitation Learning"
       file: /assets/lecture_note/COMP4212/Imitation Learning.pdf
     - title: "Model-Based RL"
+- course: PHYS1002 (Intro to Astronomy)
+  notes:
+    - title: "Introduction to Astronomy"
+      file: /assets/lecture_note/PHYS1002/Introduction 2.pdf
+    - title: "Earth/Moon/Sun"
+      file: /assets/lecture_note/Solar System 2.pdf
+    - title: "Solar System"
+      file: /assets/lecture_note/PHYS1002/Solar System.pdf
+    - title: "Stars"
+      file: /assets/lecture_note/PHYS1002/Stars.pdf
+    - title: "Black Holes & Galaxy"
+      file: /assets/lecture_note/PHYS1002/Black Holes & Galaxy.pdf
 - course: ELEC 2600 (Probability)
   notes:
     - title: "Part 1: Basic Probability "
