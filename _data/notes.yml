@@ -24,7 +24,32 @@
       file: /assets/lecture_note/COMP4421/Feature Extraction.pdf
     - title: "Image Classification"
       file: /assets/lecture_note/COMP4421/Image Classification.pdf
-
+- course: COMP4212 (Reinforcement Learning)
+  notes:
+    - title: "RL Basics"
+      file: /assets/lecture_note/COMP4212/RL Basic.pdf
+    - title: "Multi-armed Bandit"
+      file: /assets/lecture_note/COMP4212/Multi-armed Bandit.pdf
+    - title: "Markov Decision Process"
+      file: /assets/lecture_note/MDP.pdf
+    - title: "Model Free Prediction / Model Free Control "
+      file: /assets/lecture_note/COMP4212/Model Free Prediction_Control.pdf
+    - title: "Value Function Approximation"
+      file: /assets/lecture_note/COMP4212/Value function approximation.pdf
+    - title: "Advanced Tricks for DQNs"
+      file: /assets/lecture_note/COMP4212/Advanced tricks for DQN.pdf
+    - title: "Policy Gradient"
+      file: /assets/lecture_note/COMP4212/Policy Gradient.pdf
+    - title: "Actor Critics"
+      file: /assets/lecture_note/COMP4212/Actor Critic.pdf
+    - title: "Advanced Policy Gradient"
+      file: /assets/lecture_note/COMP4212/Advanced Policy Gradient.pdf
+    - title: "Continuous Control"
+      file: /assets/lecture_note/COMP4212/Continuous Control.pdf
+    - title: "Imitation Learning"
+      file: /assets/lecture_note/COMP4212/Imitation Learning.pdf
+    - title: "Model-Based RL"
+      file: /assets/lecture_note/COMP4212/Model-Based RL.pdf
 - course: MATH2033 (Math Analysis)
   notes:
     - title: "Real Number System"
@@ -53,32 +78,6 @@
       file: /assets/lecture_note/MATH2351/Nonlinear ODE.pdf
     - title: "Partial Differential Equation"
       file: /assets/lecture_note/MATH2351/Partial Derivative Equation.pdf
-- course: COMP4212 (Reinforcement Learning)
-  notes:
-    - title: "RL Basics"
-      file: /assets/lecture_note/COMP4212/RL Basic.pdf
-    - title: "Multi-armed Bandit"
-      file: /assets/lecture_note/COMP4212/Multi-armed Bandit.pdf
-    - title: "Markov Decision Process"
-      file: /assets/lecture_note/MDP.pdf
-    - title: "Model Free Prediction / Model Free Control "
-      file: /assets/lecture_note/COMP4212/Model Free Prediction_Control.pdf
-    - title: "Value Function Approximation"
-      file: /assets/lecture_note/COMP4212/Value function approximation.pdf
-    - title: "Advanced Tricks for DQNs"
-      file: /assets/lecture_note/COMP4212/Advanced tricks for DQN.pdf
-    - title: "Policy Gradient"
-      file: /assets/lecture_note/COMP4212/Policy Gradient.pdf
-    - title: "Actor Critics"
-      file: /assets/lecture_note/COMP4212/Actor Critic.pdf
-    - title: "Advanced Policy Gradient"
-      file:
-    - title: "Continuous Control"
-      file: /assets/lecture_note/COMP4212/Continuous Control.pdf
-    - title: "Imitation Learning"
-      file: /assets/lecture_note/COMP4212/Imitation Learning.pdf
-    - title: "Model-Based RL"
-      file: /assets/lecture_note/COMP4212/Model-Based RL.pdf
 - course: PHYS1002 (Intro to Astronomy)
   notes:
     - title: "Introduction to Astronomy"
