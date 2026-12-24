@@ -1,10 +1,10 @@
 'use strict';
 // Both endpoints serve the same immutable public commit. No third-party proxy or token.
-const revision='1b3d52b9592169d4480eaeffce537fc6abbe3bb0', repo='ethnyh/ethnyh.github.io';
+const revision='e649821a11c0cb9785242a9f52b3a13e0651009c', repo='ethnyh/ethnyh.github.io';
 let fallback=false;
 async function checkedChunk(c,signal,first,progress){
  const cacheKey=new URL('cache/'+c.sha,location.href).href;
- let cache;try{cache=await caches.open('orbit-30k-v1')}catch{}
+ let cache;try{cache=await caches.open('orbit-40k-v1')}catch{}
  const valid=async buf=>buf.byteLength===c.bytes && Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',buf)),v=>v.toString(16).padStart(2,'0')).join('')===c.sha;
  if(cache){
    const cached=await cache.match(cacheKey).catch(()=>null);

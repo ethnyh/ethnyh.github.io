@@ -44,11 +44,11 @@ async function load(k){
  msg.hidden=false;msg.textContent='正在读取三维帧…';canvas.style.visibility='hidden';
  reset();idx=0;clock=0;
  try{
-   const url='./'+k+'.json';
+   const url='./'+k+'.json?v=40k-44cadbac';
    const res=await fetch(url,{signal});
    if(!res.ok)throw Error('动作清单暂不可用，请刷新重试');
    const info=await res.json();if(s!==clip)return;
-   if(info.count!==240000||info.clip!==k||info.fps!==24||!info.model.startsWith('7884c015dda26d6e'))throw Error('模型数据校验失败');
+   if(info.count!==240000||info.clip!==k||info.fps!==24||info.updates!==40000||info.model!=='44cadbac56d28fae8414556f0bf729242805532df6fe98f3bc9bbfd1d30c43de')throw Error('模型数据校验失败');
    const n=info.frames.length;
    s.frames=info.frames;s.center=[];
    const span=[];
